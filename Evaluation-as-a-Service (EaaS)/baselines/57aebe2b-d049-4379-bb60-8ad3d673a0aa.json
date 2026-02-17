@@ -1,0 +1,11 @@
+{
+  "baseline_id": "57aebe2b-d049-4379-bb60-8ad3d673a0aa",
+  "version": "1.0.0",
+  "timestamp": "2026-01-03T14:06:20.604473",
+  "metrics": {
+    "accuracy": 0.885,
+    "f1": 0.8850948963516792,
+    "roc_auc": 0.0
+  },
+  "metadata": {}
+}

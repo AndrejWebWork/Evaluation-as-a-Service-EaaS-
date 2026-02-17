@@ -1,0 +1,47 @@
+{
+  "eval_id": "001a04db-22e7-4341-9cd3-365a3137670f",
+  "config_hash": "0c65236c469c4e9cb8a58c755a35156456baf86e39bb517313873e3e3800db2e",
+  "timestamp": "2026-01-03T14:06:26.313294",
+  "metrics": {
+    "accuracy": 0.895,
+    "f1": 0.8950866444950114,
+    "roc_auc": 0.0
+  },
+  "metric_details": {
+    "confidence_intervals": {
+      "accuracy": {
+        "lower": 0.854875,
+        "upper": 0.935,
+        "width": 0.080125,
+        "std": 0.022061955942300326
+      },
+      "f1": {
+        "lower": 0.8499238673867388,
+        "upper": 0.9354558573411562,
+        "width": 0.08553198995441746,
+        "std": 0.021967378612591324
+      },
+      "roc_auc": {
+        "lower": 0.0,
+        "upper": 0.0,
+        "width": 0.0,
+        "std": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        88,
+        5
+      ],
+      [
+        16,
+        91
+      ]
+    ]
+  },
+  "samples_evaluated": 2,
+  "duration_seconds": 5.481815338134766,
+  "passed": true,
+  "warnings": [],
+  "metadata": {}
+}

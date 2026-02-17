@@ -1,0 +1,33 @@
+# Example Evaluation Configuration
+
+target_type: model
+task_type: classification
+
+# Metrics to compute
+metrics:
+  - accuracy
+  - f1
+  - f1_macro
+  - roc_auc
+  - calibration_ece
+  - latency_ms
+  - robustness
+
+# Dataset configuration
+dataset_id: test_dataset_v1
+
+# Baseline for regression detection
+baseline_id: production_v1.0
+
+# Threshold configuration (pass/fail gates)
+thresholds:
+  accuracy: 0.85
+  f1: 0.80
+  latency_ms: 100
+
+# Metadata
+metadata:
+  model_version: "2.0.0"
+  experiment_name: "improved_classifier"
+  author: "ml_team"
+  description: "Evaluation of improved classification model"
